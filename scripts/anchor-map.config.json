@@ -348,6 +348,16 @@
         "ext": ".html"
       },
       "noTrailingSlash": true
+    },
+    {
+      "id": "opensre",
+      "dir": "opensre-docs-cn",
+      "origin": "https://opensre.com/docs",
+      "mirror": "https://lif3ng-vibe.github.io/docs-cn/opensre",
+      "useSourceFrontmatter": false,
+      "listFrom": {
+        "sitemap": "https://www.opensre.com/docs/sitemap.xml"
+      }
     }
   ]
 }

@@ -257,6 +257,13 @@ const RAW = [
     mirror: 'https://lif3ng-vibe.github.io/docs-cn/cli-anything',
     anchorMapUrl: 'anchor-maps/cli-anything.json',
   },
+  {
+    id: 'opensre',
+    name: 'OpenSRE 文档',
+    origin: 'https://www.opensre.com/docs',
+    mirror: 'https://lif3ng-vibe.github.io/docs-cn/opensre',
+    anchorMapUrl: 'anchor-maps/opensre.json',
+  },
 ] as const;
 
 /** 解析一次并断言全绿:内置配置出错属构建期错误,不该静默兜底 */

@@ -246,5 +246,12 @@
     "origin": "https://clianything.cc",
     "mirror": "https://lif3ng-vibe.github.io/docs-cn/cli-anything",
     "anchorMapUrl": "anchor-maps/cli-anything.json"
+  },
+  {
+    "id": "opensre",
+    "name": "OpenSRE 文档",
+    "origin": "https://www.opensre.com/docs",
+    "mirror": "https://lif3ng-vibe.github.io/docs-cn/opensre",
+    "anchorMapUrl": "anchor-maps/opensre.json"
   }
 ]
