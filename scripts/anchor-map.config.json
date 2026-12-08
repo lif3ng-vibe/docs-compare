@@ -368,6 +368,21 @@
       "listFrom": {
         "sitemap": "https://www.openui.com/sitemap.xml"
       }
+    },
+    {
+      "id": "openworker",
+      "dir": "openworker-docs-cn",
+      "origin": "https://openworker.com",
+      "mirror": "https://lif3ng-vibe.github.io/docs-cn/openworker",
+      "useSourceFrontmatter": false,
+      "listFrom": {
+        "ext": ".md",
+        "dirs": [
+          { "githubDir": "openworker-docs-cn/docs/harness/guides", "prefix": "/docs/sdk" },
+          { "githubDir": "openworker-docs-cn/docs/desktop/guides", "prefix": "/docs/desktop" },
+          { "githubDir": "openworker-docs-cn/marketing", "prefix": "/", "ext": ".html" }
+        ]
+      }
     }
   ]
 }

@@ -260,5 +260,12 @@
     "origin": "https://www.openui.com",
     "mirror": "https://lif3ng-vibe.github.io/docs-cn/openui",
     "anchorMapUrl": "anchor-maps/openui.json"
+  },
+  {
+    "id": "openworker",
+    "name": "OpenWorker 文档",
+    "origin": "https://openworker.com",
+    "mirror": "https://lif3ng-vibe.github.io/docs-cn/openworker",
+    "anchorMapUrl": "anchor-maps/openworker.json"
   }
 ]

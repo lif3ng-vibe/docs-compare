@@ -204,15 +204,43 @@ export function originPath(originUrl) {
  * 单站点全量扫描:拉页面清单,逐页抓两侧 HTML 配对。
  * 返回 { pages, results }:results[i] = { page, originUrl, map, warns, originPath } 或 { __error }。
  *
- * 页面清单三种来源:
+ * 页面清单四种来源:
  *   - 默认:GitHub API 读 docs-cn 仓库 <dir>/src/content/docs/ 下的 .md(我们维护的翻译站)
  *   - site.listFrom = { sitemap: '<url>' }:官方双语站,从 sitemap 枚举
  *   - site.listFrom = { githubDir: '<dir>', ext?: '.md' }:镜像仓库任意目录枚举(非 Starlight 布局)
+ *   - site.listFrom = { dirs: [{ githubDir, prefix?, ext? }], ext? }:多目录各映射逻辑路径前缀
+ *     (单仓库多产品布局,如 openworker 的 sdk/desktop 双构建 + 营销页)
  */
 export async function scanSite(cfg, site) {
   let pages;
   if (site.listFrom?.sitemap) {
     pages = await pagesFromSitemap(site);
+  } else if (site.listFrom?.dirs) {
+    // 多目录枚举:共享一次 GitHub 树请求,每目录各自映射逻辑路径前缀——
+    // 逻辑路径 = <prefix>/<相对路径>,目录内 index → prefix 本身;
+    // prefix 缺省为根('/'),ext 可按目录覆盖(如营销页 .html、文档 .md)。
+    const tree = JSON.parse(
+      await fetchText(`https://api.github.com/repos/${cfg.repo}/git/trees/${cfg.branch}?recursive=1`),
+    ).tree;
+    const skipNames = new Set(['README.md', 'GLOSSARY.md', 'LICENSE.md']);
+    const seen = new Set();
+    pages = [];
+    for (const d of site.listFrom.dirs) {
+      const dirPrefix = d.githubDir.replace(/\/+$/, '') + '/';
+      const base = d.prefix === undefined || d.prefix === '' ? '/' : '/' + d.prefix.replace(/^\/+|\/+$/g, '');
+      const rootPath = base === '/' ? '/' : base;
+      const ext = d.ext ?? site.listFrom.ext ?? '.md';
+      for (const t of tree) {
+        if (t.type !== 'blob' || !t.path.startsWith(dirPrefix) || !t.path.endsWith(ext)) continue;
+        if (skipNames.has(t.path.slice(dirPrefix.length))) continue;
+        const noExt = t.path.slice(dirPrefix.length).slice(0, -ext.length);
+        const logicalPath =
+          noExt === 'index' ? rootPath : `${base === '/' ? '' : base}/${noExt.replace(/\/index$/, '')}`;
+        if (seen.has(logicalPath)) continue; // 跨目录逻辑路径去重
+        seen.add(logicalPath);
+        pages.push({ file: t.path, logicalPath });
+      }
+    }
   } else if (site.listFrom?.githubDir) {
     // GitHub 树枚举镜像仓库任意目录下的文档文件(非 Starlight 布局的镜像站,
     // 如 Mintlify 扁平布局 <dir>/*.md):逻辑路径 = 剥目录前缀与扩展名,index → 根。

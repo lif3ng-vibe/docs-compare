@@ -1,0 +1,321 @@
+{
+  "/docs/sdk/alignment": {
+    "选择审批模式": "choose-an-approval-mode",
+    "保持各层相互独立": "keep-the-layers-independent"
+  },
+  "/docs/sdk/architecture": {
+    "智能体会话轮次与模型调用": "agent-session-turn-and-model-call",
+    "在应用内运行": "run-inside-your-application",
+    "连接到共享服务": "connect-to-a-shared-service",
+    "边缘应用实践": "an-edge-application-in-practice",
+    "了解工具在哪里执行": "know-where-a-tool-executes",
+    "需要时再开启记录": "add-recording-when-you-need-it"
+  },
+  "/docs/sdk/attachments": {
+    "在消息之后添加文件": "add-files-after-a-message",
+    "交错排列文本与文件": "interleave-text-and-files",
+    "连接到服务": "connect-to-a-service",
+    "格式限制与恢复": "formats-limits-and-recovery",
+    "护栏与隐私": "guardrails-and-privacy",
+    "升级现有存储": "upgrade-an-existing-store"
+  },
+  "/docs/sdk/aws": {
+    "设置流程": "setup-flow",
+    "从源码规划部署": "plan-a-deployment-from-source"
+  },
+  "/docs/sdk/azure": {
+    "设置流程": "setup-flow",
+    "从源码规划部署": "plan-a-deployment-from-source"
+  },
+  "/docs/sdk/compliance": {
+    "捕获与检查": "capture-and-inspect",
+    "导出与保留": "export-and-retain",
+    "外部安全检查": "external-security-checks",
+    "配置捕获与交付": "configure-capture-and-delivery",
+    "预览外部扫描器策略": "preview-an-external-scanner-policy"
+  },
+  "/docs/sdk/deployment": {
+    "选择平台": "choose-a-platform",
+    "选择执行位置": "choose-execution-placement"
+  },
+  "/docs/sdk/desktop": {
+    "你将构建什么": "what-youll-build",
+    "基本流程": "the-basic-flow",
+    "用你的编程智能体构建": "build-with-your-coding-agent",
+    "启动内嵌-harness": "start-the-embedded-harness",
+    "连接模型": "connect-a-model",
+    "创建智能体并流式输出其回答": "create-the-agent-and-stream-its-answer",
+    "打包你的应用": "package-your-application",
+    "打造你自己的版本": "make-it-yours"
+  },
+  "/docs/sdk/edge-inspection": {
+    "无需-kubernetes-即可试用": "try-it-without-kubernetes",
+    "将智能体迁移到服务": "move-the-agent-to-a-service",
+    "值得关注的要点": "what-to-look-for"
+  },
+  "/docs/sdk/gcp": {
+    "设置流程": "setup-flow"
+  },
+  "/docs/sdk/guardrails": {
+    "从两条规则开始": "start-with-two-rules",
+    "模式不够用时使用单独的模型": "use-a-separate-model-when-a-pattern-is-insufficient",
+    "钩子与自定义替换": "hooks-and-custom-replacements",
+    "拦截意味着什么": "what-a-block-means",
+    "只观察不接管": "observe-without-taking-control",
+    "审计策略决策": "audit-policy-decisions",
+    "prisma-airs-与其他扫描器": "prisma-airs-and-other-scanners",
+    "服务配置与可选打包": "service-configuration-and-optional-packaging",
+    "升级现有安装": "upgrade-an-existing-installation",
+    "服务部署": "service-deployment",
+    "运行时集成": "runtime-integrations"
+  },
+  "/docs/sdk": {
+    "选择路线": "choose-a-track",
+    "添加产品所需的能力": "add-the-capabilities-your-product-needs",
+    "理解架构": "understand-the-architecture"
+  },
+  "/docs/sdk/observability": {
+    "可查看的内容": "what-you-can-inspect",
+    "本地记录": "record-locally",
+    "导出追踪": "export-traces",
+    "检查轮次及其子级": "inspect-a-turn-and-its-children",
+    "在服务集群上管理记录": "manage-recording-on-a-service-cluster",
+    "记录评估": "record-evaluations",
+    "证据与审计": "evidence-and-audits"
+  },
+  "/docs/sdk/openshell": {
+    "各组件的运行位置": "where-each-component-runs",
+    "运行时配置执行环境与团队": "profiles-environments-and-teams",
+    "安装与验证": "installation-and-verification",
+    "选择集群循环的运行位置": "choose-cluster-loop-placement"
+  },
+  "/docs/sdk/private-kubernetes": {
+    "你需要提供的内容": "what-you-provide",
+    "安装流程": "installation-flow"
+  },
+  "/docs/sdk/providers": {
+    "凭据从哪里读取": "where-credentials-are-read",
+    "注册云端或本地连接": "register-a-cloud-or-local-connection",
+    "流式-token-用量": "streaming-token-usage",
+    "anthropic-提示词缓存": "anthropic-prompt-caching",
+    "gemini-工具对话": "gemini-tool-conversations",
+    "推理请求选项": "inference-request-options",
+    "原生提供商集成": "native-provider-integrations"
+  },
+  "/docs/sdk/railway": {
+    "使用技能构建": "build-with-the-skill",
+    "准备你的服务器": "prepare-your-server",
+    "部署-pdf-notes": "deploy-pdf-notes",
+    "验证你的部署": "verify-your-deployment"
+  },
+  "/docs/sdk/reference": {
+    "查找确切的类型": "find-the-exact-types"
+  },
+  "/docs/sdk/releases": {
+    "已发布的包": "published-packages",
+    "本次发布包含的内容": "what-changed-in-this-release",
+    "从源码构建-rust": "rust-from-source",
+    "示例与源码链接": "examples-and-source-links",
+    "升级应用": "upgrade-an-application"
+  },
+  "/docs/sdk/server": {
+    "你将构建什么": "what-youll-build",
+    "基本流程": "the-basic-flow",
+    "用你的编程智能体构建": "build-with-your-coding-agent",
+    "创建文档智能体": "create-the-document-agent",
+    "让每个-pdf-拥有自己的会话": "give-each-pdf-its-own-session",
+    "部署应用": "deploy-the-application",
+    "把它变成你自己的": "make-it-yours",
+    "连接到站点本地服务": "connect-to-a-site-local-service"
+  },
+  "/docs/sdk/sessions": {
+    "智能体身份与工作区": "agent-identity-and-workspace",
+    "应用重启后继续": "continue-after-an-application-restart",
+    "每轮的上下文与限制": "context-and-limits-for-each-turn",
+    "引导自动批准器与压缩器": "guide-the-auto-approver-and-compactor",
+    "附加文件": "attach-a-file",
+    "导入对话": "import-a-conversation",
+    "审批与提问": "approvals-and-questions",
+    "独立子智能体": "standalone-sub-agents",
+    "团队": "teams",
+    "工具变更与已保存的会话": "tool-changes-and-saved-sessions",
+    "更改会话审批调用的方式": "change-how-a-session-approves-calls",
+    "压缩已保存的会话": "compact-a-saved-session",
+    "展示达到上限的运行": "display-a-run-that-reached-a-limit"
+  },
+  "/docs/sdk/streaming": {
+    "启用推理内容展示": "enable-reasoning-display",
+    "诊断提供商故障": "diagnose-provider-failures",
+    "带工具审批的流式输出": "streaming-with-tool-approvals",
+    "展示审批决策": "show-approval-decisions",
+    "提供商路由元数据": "provider-route-metadata",
+    "流式审批并继续同一轮次": "stream-approve-and-continue-the-same-turn"
+  },
+  "/docs/sdk/subagents": {
+    "选择智能体的协作方式": "choose-how-agents-work-together",
+    "启用独立子智能体": "enable-standalone-sub-agents",
+    "团队": "teams",
+    "父模型收到的工具": "the-tool-the-parent-model-receives",
+    "在你的-ui-中处理子级活动": "handle-child-activity-in-your-ui"
+  },
+  "/docs/sdk/tools": {
+    "注册应用回调": "register-an-application-callback",
+    "连接-mcp-服务器": "connect-an-mcp-server",
+    "工具名称与目录作用域": "tool-names-and-directory-scope",
+    "工作区之外的文件访问": "file-access-outside-the-workspace",
+    "在你的-ui-中关联工具活动": "correlate-tool-activity-in-your-ui",
+    "来自应用回调的图像": "images-from-application-callbacks",
+    "展示工具活动": "display-tool-activity"
+  },
+  "/docs/sdk/troubleshooting": {
+    "智能体注册被拒绝": "agent-registration-is-rejected",
+    "工具操作结果未知": "a-tool-action-has-an-unknown-outcome"
+  },
+  "/docs/sdk/upgrades": {
+    "sqlite-应用": "sqlite-applications",
+    "postgresql-服务": "postgresql-services",
+    "记录存储": "recording-storage",
+    "升级后检查": "check-after-an-upgrade"
+  },
+  "/docs/desktop/approvals": {
+    "了解各模式": "understand-the-modes",
+    "审阅审批卡片": "review-an-approval-card",
+    "启用自动审查器": "enable-the-automatic-reviewer",
+    "工具调用如何接受审查": "how-a-tool-call-is-reviewed",
+    "试用影子评估": "try-shadow-evaluation",
+    "当你不在时": "when-you-are-away"
+  },
+  "/docs/desktop/automations": {
+    "先从仅产出草稿的工作流开始": "start-with-a-draft-only-workflow",
+    "检查一次运行": "review-a-run",
+    "确保宿主机器可用": "keep-the-host-available",
+    "暂停并调整": "pause-and-change-it"
+  },
+  "/docs/desktop/coding": {
+    "从范围可控的改动开始": "start-with-a-bounded-change",
+    "跟进工作进展": "follow-the-work",
+    "弄清正在编辑的是哪个检出目录": "know-which-checkout-is-being-edited",
+    "发布前先做审查": "review-before-publishing",
+    "在远程仓库上工作": "work-on-a-remote-repository"
+  },
+  "/docs/desktop/connectors": {
+    "连接账户": "connect-an-account",
+    "为任务启用服务": "enable-it-for-the-task",
+    "通过-mcp-添加工具": "add-tools-through-mcp",
+    "在另一台机器上": "on-another-machine"
+  },
+  "/docs/desktop/coworkers": {
+    "查找并启用协作者": "find-and-enable-a-coworker",
+    "为协作者提供合适的上下文": "give-the-coworker-the-right-context",
+    "委派与团队": "delegation-and-teams",
+    "安装你信任的协作者": "install-a-coworker-you-trust"
+  },
+  "/docs/desktop/first-task": {
+    "设置你的模型": "set-up-your-model",
+    "打开示例文件夹": "open-the-sample-folder",
+    "请求生成简报": "ask-for-the-brief",
+    "复核建议执行的操作": "review-the-proposed-action",
+    "检查生成的文件": "check-the-finished-file",
+    "在同一个会话中继续完善": "refine-it-in-the-same-session"
+  },
+  "/docs/desktop/how-it-works": {
+    "协作者各有分工": "coworkers-have-different-jobs",
+    "对话就是进行中的任务": "a-conversation-is-the-ongoing-task",
+    "机器是工作运行的地方": "a-machine-is-where-work-runs",
+    "沙盒限制工具执行": "a-sandbox-limits-tool-execution",
+    "权限作用于操作": "permissions-apply-to-actions"
+  },
+  "/docs/desktop": {
+    "从你手头已有的工作开始": "start-with-work-you-already-have",
+    "探索应用": "explore-the-app",
+    "交给它一项任务然后一起协作": "give-it-a-task-then-work-together",
+    "选择给它多大的自主权": "choose-how-much-autonomy-to-give",
+    "使用你选定的模型": "use-your-choice-of-model"
+  },
+  "/docs/desktop/local-models": {
+    "从-ollama-开始": "start-with-ollama",
+    "使用其他本地服务器": "use-another-local-server",
+    "平衡上下文内存与速度": "balance-context-memory-and-speed",
+    "另一台计算机上的服务器": "a-server-on-another-computer",
+    "了解隐私边界": "understand-the-privacy-boundary"
+  },
+  "/docs/desktop/machines": {
+    "准备机器": "prepare-the-machine",
+    "让控制器可达": "make-the-controller-reachable",
+    "注册机器": "enroll-it",
+    "为它配置模型与工具访问权限": "give-it-model-and-tool-access",
+    "让它持续运行": "keep-it-running"
+  },
+  "/docs/desktop/models": {
+    "使用-api-密钥连接": "connect-with-an-api-key",
+    "使用受支持的账户连接": "use-a-supported-account-connection",
+    "添加自定义端点": "add-a-custom-endpoint",
+    "为对话选择模型": "choose-a-model-for-a-conversation"
+  },
+  "/docs/desktop/native-sandbox": {
+    "在-macos-上": "on-macos",
+    "在-windows-上": "on-windows",
+    "刻意共享登录凭据": "share-logins-deliberately",
+    "检查与故障排查": "check-and-troubleshoot"
+  },
+  "/docs/desktop/openshell": {
+    "准备机器": "prepare-the-machine",
+    "设置-openshell": "set-up-openshell",
+    "文件与工具的工作方式": "how-files-and-tools-work",
+    "审批与连接器仍然适用": "approvals-and-connectors-still-apply",
+    "设置失败时": "when-setup-fails"
+  },
+  "/docs/desktop/privacy": {
+    "信息的去向": "where-information-goes",
+    "凭据与账号连接": "credentials-and-account-connections",
+    "谨慎共享文件": "share-files-deliberately",
+    "记忆录制与导出": "memory-recordings-and-exports",
+    "分享诊断信息之前": "before-sharing-diagnostics"
+  },
+  "/docs/desktop/run-location": {
+    "开始远程会话": "start-a-remote-conversation",
+    "分清三个位置": "keep-the-three-locations-straight",
+    "跟进远程工作": "follow-remote-work",
+    "本地还是远程": "decide-between-local-and-remote"
+  },
+  "/docs/desktop/sandbox": {
+    "选择执行边界": "choose-an-execution-boundary",
+    "沙盒内外各有什么": "what-is-inside-and-outside",
+    "网络与凭据需要显式选择": "network-and-credentials-are-explicit-choices",
+    "验证新会话": "verify-a-new-session"
+  },
+  "/docs/desktop/security": {
+    "选择调查方式": "choose-the-investigation",
+    "从发现结果入手而不是自动修复": "start-with-findings-not-automatic-remediation",
+    "审查证据": "review-the-evidence",
+    "控制访问": "control-access"
+  },
+  "/docs/desktop/sessions-files": {
+    "选择工作文件夹": "choose-a-working-folder",
+    "授予其他文件夹的访问权限": "give-access-to-another-folder",
+    "为消息附加上下文": "attach-context-to-a-message",
+    "查找并检查交付物": "find-and-check-deliverables",
+    "继续还是重新开始": "continue-or-start-fresh"
+  },
+  "/docs/desktop/skills-memory": {
+    "将技能用于可重复执行的指令": "use-a-skill-for-repeatable-instructions",
+    "保持权限分离": "keep-permissions-separate",
+    "查看已保存的记忆": "review-saved-memory",
+    "在远程机器上": "on-a-remote-machine"
+  },
+  "/docs/desktop/troubleshooting": {
+    "无法发送或模型出错": "cant-send-or-the-model-fails",
+    "文件无法读取或写入": "files-cant-be-read-or-written",
+    "智能体正在等待": "the-agent-is-waiting",
+    "远程机器无法连接": "a-remote-machine-wont-connect",
+    "沙盒阻碍了工作": "a-sandbox-blocks-work",
+    "语音输入未就绪": "voice-input-isnt-ready",
+    "更新应用": "update-the-app",
+    "报告问题": "report-a-problem"
+  },
+  "/docs/desktop/voice": {
+    "准备语音输入": "prepare-voice-input",
+    "听写一条消息": "dictate-a-message",
+    "哪些内容留在本地": "what-stays-local"
+  }
+}

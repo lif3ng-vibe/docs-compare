@@ -271,6 +271,13 @@ const RAW = [
     mirror: 'https://lif3ng-vibe.github.io/docs-cn/openui',
     anchorMapUrl: 'anchor-maps/openui.json',
   },
+  {
+    id: 'openworker',
+    name: 'OpenWorker 文档',
+    origin: 'https://openworker.com',
+    mirror: 'https://lif3ng-vibe.github.io/docs-cn/openworker',
+    anchorMapUrl: 'anchor-maps/openworker.json',
+  },
 ] as const;
 
 /** 解析一次并断言全绿:内置配置出错属构建期错误,不该静默兜底 */
