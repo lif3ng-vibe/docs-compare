@@ -1,0 +1,1162 @@
+{
+  "/docs/autofix": {
+    "使用服务端包": "use-the-server-package",
+    "直接调用-api": "call-the-api-directly",
+    "修复无效的生成结果": "fix-an-invalid-generation",
+    "请求": "request",
+    "读取结果": "read-the-result",
+    "错误码": "error-codes",
+    "包裹格式": "framing",
+    "限制": "limits",
+    "数据": "data",
+    "定价": "pricing",
+    "错误": "errors",
+    "可靠性监控": "reliability-monitoring",
+    "消费流": "consume-the-stream",
+    "不用-sdk-的情况": "without-an-sdk"
+  },
+  "/docs/deploy": {
+    "开始之前": "before-you-start",
+    "部署": "deploy",
+    "配置-api-密钥": "configure-api-keys"
+  },
+  "/docs/getting-started": {
+    "创建新应用": "create-a-new-app",
+    "端到端集成": "end-to-end-integration",
+    "下一步": "next-steps",
+    "1-创建组件库": "1-create-a-component-library",
+    "2-导出组件库规范": "2-export-the-library-specification",
+    "3-调用模型": "3-call-a-model",
+    "4-渲染-ui": "4-render-the-ui"
+  },
+  "/docs": {
+    "工作原理": "how-it-works",
+    "openui-包含什么": "whats-in-openui",
+    "集成": "integrations"
+  },
+  "/docs/api-reference/a2ui": {
+    "包结构": "package-structure",
+    "安装": "installation",
+    "协议流程": "protocol-flow",
+    "创建客户端": "create-a-client",
+    "处理智能体消息": "process-agent-messages",
+    "组件更新": "component-updates",
+    "surface-状态": "surface-state",
+    "数据模型更新": "data-model-updates",
+    "在-react-中渲染-surface": "render-a-surface-in-react",
+    "动作": "actions",
+    "智能体函数": "agent-functions",
+    "渲染器函数": "renderer-functions",
+    "能力与渲染器元数据": "capabilities-and-renderer-metadata",
+    "运行时校验与-typescript-类型": "runtime-validation-and-typescript-types",
+    "客户端-api": "client-api",
+    "错误与清理": "errors-and-cleanup",
+    "兼容性说明": "compatibility-notes",
+    "支持的消息": "supported-messages",
+    "流式生成组件": "streaming-component-generation"
+  },
+  "/docs/api-reference/angular-lang": {
+    "安装": "install",
+    "定义组件库": "define-a-library",
+    "用-rendernode-嵌套组件": "nested-components-with-rendernode",
+    "上下文与信号": "context-and-signals",
+    "表单校验": "form-validation",
+    "工具提供者": "tool-providers",
+    "解析器与错误": "parser-and-errors",
+    "类型": "types",
+    "输入": "inputs",
+    "输出": "outputs",
+    "动作": "actions",
+    "字段状态与默认值": "field-state-and-defaults"
+  },
+  "/docs/api-reference/assistant-ui": {
+    "安装": "install",
+    "工具集-api": "toolkit-apis",
+    "渲染器-api": "renderer-apis",
+    "指令-api": "instruction-apis",
+    "运行时支持与续聊": "runtime-support-and-continuation",
+    "导出": "exports"
+  },
+  "/docs/api-reference/channels": {
+    "安装": "install",
+    "入口点": "entry-points",
+    "快速开始": "quickstart",
+    "卡片的工作方式": "how-a-card-works",
+    "teamsdiscordtelegram-和-whatsapp": "teams-discord-telegram-and-whatsapp",
+    "图表": "charts",
+    "其他导出": "other-exports"
+  },
+  "/docs/api-reference/cli": {
+    "安装": "installation",
+    "全局选项": "global-options",
+    "编码智能体": "coding-agents",
+    "遥测": "telemetry",
+    "另请参阅": "see-also"
+  },
+  "/docs/api-reference/devtools": {
+    "安装": "installation",
+    "cdn通过-react-lang": "cdn-via-react-lang",
+    "通过包安装": "package-installation",
+    "属性": "props"
+  },
+  "/docs/api-reference": {
+    "从哪里开始": "where-to-start",
+    "核心": "core",
+    "渲染器": "renderers",
+    "聊天": "chat",
+    "智能体集成": "agent-integrations",
+    "聊天平台": "chat-platforms",
+    "服务端": "server",
+    "组件库": "component-libraries",
+    "工具": "tooling"
+  },
+  "/docs/api-reference/langchain": {
+    "安装": "install",
+    "数据流": "data-flow",
+    "连接-openui-前端": "connect-the-openui-frontend",
+    "导出": "exports",
+    "serverless-平台上的清理": "cleanup-on-serverless-platforms"
+  },
+  "/docs/api-reference/react-email": {
+    "安装": "install",
+    "生成-html": "generating-html",
+    "导出": "exports"
+  },
+  "/docs/api-reference/react-headless": {
+    "导入": "import",
+    "流式适配器": "stream-adapters",
+    "消息格式适配器": "message-format-adapters",
+    "消息类型": "message-types",
+    "流式工具": "streaming-utilities"
+  },
+  "/docs/api-reference/react-ui": {
+    "导入": "import",
+    "样式": "styling",
+    "聊天界面": "chat-interface",
+    "属性agentinterfaceprops": "props-agentinterfaceprops",
+    "ui-定制类型": "ui-customization-types",
+    "组件库导出": "component-library-exports",
+    "skeleton-组件": "skeleton-components"
+  },
+  "/docs/api-reference/server": {
+    "安装": "install",
+    "客户端": "client",
+    "会话": "conversations",
+    "工件": "artifacts",
+    "sdk-集成": "sdk-integrations",
+    "错误": "errors",
+    "导出": "exports",
+    "仪表盘方法": "dashboard-methods",
+    "会话消息": "conversation-messages",
+    "mcp-服务器": "mcp-servers",
+    "autofix-错误": "autofix-errors"
+  },
+  "/docs/api-reference/svelte-lang": {
+    "安装": "install",
+    "定义组件库": "define-a-library",
+    "使用-rendernode-渲染嵌套组件": "nested-components-with-rendernode",
+    "上下文辅助函数": "context",
+    "表单校验": "form-validation",
+    "解析器": "parser",
+    "类型": "types",
+    "动作": "actions",
+    "字段状态与默认值": "field-state-and-defaults"
+  },
+  "/docs/api-reference/vue-lang": {
+    "安装": "install",
+    "定义组件库": "define-a-library",
+    "用-userendernode-嵌套组件": "nested-components-with-rendernode",
+    "上下文组合式函数": "context-composables",
+    "表单校验": "form-validation",
+    "工具提供者": "tool-providers",
+    "解析器与错误": "parser-and-errors",
+    "类型": "types",
+    "动作": "actions",
+    "字段状态与默认值": "field-state-and-defaults"
+  },
+  "/docs/build-agents/assistant-ui": {
+    "安装": "install",
+    "渲染-openui-lang": "render-openui-lang",
+    "处理操作": "handle-actions"
+  },
+  "/docs/build-agents/chat-ui": {
+    "对比各选项": "compare-the-options",
+    "每个聊天界面都需要什么": "what-every-chat-ui-needs",
+    "指南": "guides"
+  },
+  "/docs/build-agents/conversation-history": {
+    "更早的助手轮次": "earlier-assistant-turns",
+    "工具调用与结果": "tool-calls-and-results",
+    "用户操作": "user-actions",
+    "更早轮次中的表单值": "form-values-on-earlier-turns",
+    "长会话": "long-conversations"
+  },
+  "/docs/build-agents/copilotkit": {
+    "安装": "install",
+    "渲染-openui-lang": "render-openui-lang",
+    "处理操作": "handle-actions"
+  },
+  "/docs/build-agents/custom-chat-ui": {
+    "安装": "install",
+    "渲染-openui-lang": "render-openui-lang",
+    "处理操作": "handle-actions"
+  },
+  "/docs/build-agents/how-it-works": {
+    "一轮对话的完整流程": "one-turn-end-to-end",
+    "gateway-在其中的位置": "where-gateway-fits"
+  },
+  "/docs/build-agents": {
+    "快速开始": "quickstart",
+    "工作原理": "how-it-works",
+    "配置后端": "set-up-the-backend",
+    "选择聊天界面": "choose-a-chat-ui",
+    "在生产环境运行": "run-it-in-production"
+  },
+  "/docs/build-agents/tools": {
+    "如何选择": "which-to-use",
+    "智能体侧工具": "agent-side-tools",
+    "界面侧工具": "ui-side-tools",
+    "两者结合使用": "using-both"
+  },
+  "/docs/build-agents/ui-generation": {
+    "1-安装依赖包": "1-install-the-packages",
+    "2-定义组件库": "2-define-a-component-library",
+    "3-导出组件库规范": "3-export-the-library-specification",
+    "4-调用模型": "4-call-the-model",
+    "5-把响应流式传给聊天界面": "5-stream-the-response-to-the-chat-ui"
+  },
+  "/docs/dashboards/add-to-your-agent": {
+    "添加-create-工具": "add-the-create-tool",
+    "添加-edit-工具": "add-the-edit-tool",
+    "添加-get-工具": "add-the-get-tool",
+    "在聊天路由中调用工具": "call-the-tools-from-the-chat-route",
+    "指导智能体": "instruct-the-agent",
+    "渲染工具结果": "render-the-tool-result",
+    "重新加载聊天": "reload-the-chat"
+  },
+  "/docs/dashboards/authentication": {
+    "api-密钥": "api-key",
+    "创建客户端": "create-the-client",
+    "用户-id": "the-user-id",
+    "前端令牌路由": "frontend-token-route",
+    "连接浏览器": "connect-the-browser"
+  },
+  "/docs/dashboards/connect-data": {
+    "定义数据工具": "define-a-data-tool",
+    "使用-context": "use-the-context",
+    "mcp-服务器": "mcp-servers",
+    "添加解释器路由": "add-the-interpreter-route",
+    "编写准则": "guidelines"
+  },
+  "/docs/dashboards/define-dashboards": {
+    "组件库": "component-library",
+    "提示词选项": "prompt-options",
+    "自带组件库": "bring-your-own-library",
+    "生成-spec": "generate-the-spec"
+  },
+  "/docs/dashboards/edit": {
+    "获取-id": "get-the-id",
+    "编写提示词": "write-the-prompt",
+    "用户看到什么": "what-the-user-sees"
+  },
+  "/docs/dashboards/generate": {
+    "响应": "the-response",
+    "编写提示词": "write-the-prompt",
+    "仪表盘何时保存": "when-the-dashboard-is-saved"
+  },
+  "/docs/dashboards/how-it-works": {
+    "仪表盘的构建过程": "how-a-dashboard-is-built",
+    "核心概念": "key-concepts",
+    "模型": "model",
+    "js-解释器": "js-interpreter",
+    "渲染器": "renderer",
+    "编辑": "edits"
+  },
+  "/docs/dashboards": {
+    "用例": "use-cases",
+    "开始使用": "get-started",
+    "功能特性": "features",
+    "实时数据": "live-data",
+    "自动刷新": "auto-refresh",
+    "计算字段": "computed-fields",
+    "交互式筛选器": "interactive-filters",
+    "预置与自定义组件": "prebuilt-and-custom-components",
+    "增量编辑": "incremental-edits",
+    "输出校验": "validated-output",
+    "数百个模型": "hundreds-of-models",
+    "mcp-服务器": "mcp-servers"
+  },
+  "/docs/dashboards/list": {
+    "筛选": "filter",
+    "返回值": "returns",
+    "固定重命名与删除": "pin-rename-and-delete",
+    "打开仪表盘": "open-a-dashboard",
+    "已固定与最近": "pinned-and-recent",
+    "我的与共享的": "mine-and-shared",
+    "新建仪表盘": "new-dashboards"
+  },
+  "/docs/dashboards/manage-from-server": {
+    "以用户或组织身份操作": "act-as-a-user-or-as-your-org",
+    "方法": "methods",
+    "列表": "list",
+    "共享": "share",
+    "仪表盘对象": "the-dashboard",
+    "错误": "errors"
+  },
+  "/docs/dashboards/quickstart": {
+    "运行示例": "run-the-example",
+    "试一试": "try-it"
+  },
+  "/docs/dashboards/render": {
+    "属性": "props",
+    "布局": "layouts",
+    "插槽": "slots",
+    "渲染器状态": "renderer-state",
+    "数据来源": "data-sources",
+    "主题": "theme",
+    "interpreter-作为函数": "interpreter-as-a-function",
+    "聊天中的卡片": "card-in-the-chat",
+    "侧边面板": "side-panel",
+    "就地渲染": "in-place",
+    "工具返回之前": "before-the-tool-returns"
+  },
+  "/docs/dashboards/security": {
+    "浏览器中不运行任何生成代码": "no-generated-code-runs-in-the-browser",
+    "js-解释器": "the-js-interpreter",
+    "脚本永远不会进入浏览器": "scripts-never-reach-the-browser",
+    "你的数据工具": "your-data-tools",
+    "发送给模型提供商的内容": "what-goes-to-the-model-provider",
+    "仪表盘打开时的数据": "data-when-a-dashboard-opens",
+    "openui-存储什么": "what-openui-stores",
+    "访问控制": "access"
+  },
+  "/docs/dashboards/sharing": {
+    "谁能做什么": "who-can-do-what",
+    "组": "groups",
+    "从浏览器共享": "share-from-the-browser",
+    "从服务端共享": "share-from-your-server",
+    "列表": "lists",
+    "限制": "limits"
+  },
+  "/demos": {
+    "精选": "featured",
+    "演练场": "playground",
+    "社区项目": "community-projects"
+  },
+  "/cookbooks/booking-assistant": {
+    "你将构建什么": "what-youll-build",
+    "工作原理": "how-it-works",
+    "运行示例": "run-the-example",
+    "逐步搭建": "build-it-step-by-step",
+    "验证效果": "verify-it-works",
+    "适配你自己的库存": "adapt-it-to-your-inventory",
+    "参考资料": "references",
+    "为什么用预填表单": "why-a-prefilled-form",
+    "为什么通过自己的工具调用-mcp-服务器": "why-call-the-mcp-server-from-your-own-tool",
+    "1-连接-mcp-服务器": "1-connect-to-the-mcp-server",
+    "2-暴露一个搜索工具": "2-expose-a-search-tool",
+    "3-选择组件": "3-choose-the-components",
+    "4-描述预订流程": "4-describe-the-booking-flow",
+    "5-连接-agent-interface": "5-connect-agent-interface"
+  },
+  "/cookbooks/conversational-analytics": {
+    "你将构建什么": "what-youll-build",
+    "工作原理": "how-it-works",
+    "运行示例": "run-the-example",
+    "逐步搭建": "build-it-step-by-step",
+    "验证效果": "verify-it-works",
+    "适配你自己的数据": "adapt-it-to-your-data",
+    "参考资料": "references",
+    "为什么用工具而不是-sql": "why-a-tool-not-sql",
+    "1-准备数据": "1-prepare-the-data",
+    "2-暴露一个查询工具": "2-expose-a-query-tool",
+    "3-选择组件": "3-choose-the-components",
+    "4-连接-agent-interface": "4-connect-agent-interface",
+    "5-流式输出回答": "5-stream-the-answer"
+  },
+  "/cookbooks/document-comparison": {
+    "你将构建什么": "what-youll-build",
+    "工作原理": "how-it-works",
+    "运行示例": "run-the-example",
+    "逐步搭建": "build-it-step-by-step",
+    "验证效果": "verify-it-works",
+    "适配你自己的文档": "adapt-it-to-your-documents",
+    "参考资料": "references",
+    "为什么要检索段落": "why-retrieve-passages",
+    "为什么用嵌入": "why-embeddings",
+    "1-准备文档": "1-prepare-the-documents",
+    "2-暴露一个搜索工具": "2-expose-a-search-tool",
+    "3-选择组件": "3-choose-the-components",
+    "4-定制-agent-interface": "4-customize-agent-interface",
+    "5-流式输出回答": "5-stream-the-answer"
+  },
+  "/docs/gateway/authentication": {
+    "推理-api-密钥": "inference-api-key",
+    "前端令牌": "frontend-tokens",
+    "签发前端令牌": "mint-a-frontend-token",
+    "在浏览器中调用-conversations-api": "call-the-conversations-api-from-the-browser",
+    "从你的服务端访问用户会话": "users-conversations-from-your-server"
+  },
+  "/docs/gateway/byok": {
+    "添加提供商密钥": "add-a-provider-key",
+    "各提供商的路由与计费": "provider-specific-routing-and-billing"
+  },
+  "/docs/gateway/conversations-from-server": {
+    "所有者": "owners",
+    "方法": "methods",
+    "chat-completions-与-langgraph-消息": "chat-completions-and-langgraph-messages",
+    "会话对象": "the-conversation",
+    "条目": "items",
+    "错误": "errors"
+  },
+  "/docs/gateway/generate-openui-lang": {
+    "1-创建组件库": "1-create-a-component-library",
+    "2-导出组件库规范": "2-export-the-library-specification",
+    "3-创建推理-api-密钥": "3-create-an-inference-api-key",
+    "4-选择生成端点": "4-choose-a-generation-endpoint",
+    "5-渲染-ui": "5-render-the-ui"
+  },
+  "/docs/gateway": {
+    "选择-api": "choose-an-api",
+    "openui-gateway-提供什么": "what-openui-gateway-provides"
+  },
+  "/docs/gateway/migrate-to-openui-gateway": {
+    "开始之前": "before-you-begin",
+    "更新客户端": "update-the-client",
+    "更新模型标识符": "update-the-model-identifier",
+    "添加生成式-ui": "add-generative-ui",
+    "从-v1embed-迁移": "move-from-v1embed",
+    "验证迁移结果": "verify-the-migration"
+  },
+  "/docs/gateway/models": {
+    "可用性与能力": "availability-and-capabilities",
+    "支持的模型": "supported-models",
+    "提供商路由": "provider-routing",
+    "重要字段": "important-fields",
+    "其他字段": "other-fields"
+  },
+  "/docs/gateway/pricing-credits": {
+    "免费与付费套餐": "free-and-paid-plans",
+    "网关费率": "gateway-rates",
+    "自带密钥byok": "bring-your-own-key-byok",
+    "在-console-中管理套餐": "manage-your-plan-in-the-console",
+    "托管工具": "hosted-tools",
+    "查询模型定价": "finding-model-pricing"
+  },
+  "/docs/gateway/prompt-caching": {
+    "提示词缓存的意义": "why-prompt-caching-matters",
+    "启用缓存": "enabling-caching",
+    "各提供商的行为": "provider-behavior",
+    "限制": "limitations"
+  },
+  "/docs/gateway/reliability": {
+    "网关如何提升可靠性": "how-gateway-improves-reliability",
+    "从提供商故障中恢复": "recover-from-provider-failures",
+    "修复无效的模型输出": "correct-invalid-model-output",
+    "你的应用仍需掌控的部分": "what-your-application-still-controls",
+    "追踪可靠性": "track-reliability"
+  },
+  "/docs/integrations": {
+    "智能体框架": "agent-frameworks",
+    "聊天前端": "chat-frontends",
+    "渲染器": "renderers",
+    "后端语言与框架": "backend-languages-and-frameworks",
+    "组件库": "component-libraries",
+    "智能体-harness": "harnesses",
+    "其他": "miscellaneous"
+  },
+  "/docs/mcp": {
+    "智能体技能": "agent-skill",
+    "对-llm-友好的文档": "llm-friendly-docs",
+    "通过-skills-cli-安装推荐": "install-via-the-skills-cli-recommended",
+    "技能覆盖的内容": "what-the-skill-covers"
+  },
+  "/docs/reliability/dashboard": {
+    "可靠性仪表盘": "reliability-dashboard",
+    "查看错误类别": "inspect-an-error-category",
+    "查看单次出现": "inspect-a-single-occurrence"
+  },
+  "/docs/reliability": {
+    "启用监控": "enable-monitoring",
+    "排查失败": "investigate-failures"
+  },
+  "/docs/reliability/installation": {
+    "使用-gateway-或-autofix": "using-gateway-or-autofix",
+    "使用自有模型集成": "using-your-own-model-integration",
+    "1-安装-sdk": "1-install-the-sdk",
+    "2-创建客户端密钥": "2-create-a-client-key",
+    "3-初始化一次": "3-initialize-once"
+  },
+  "/docs/reliability/optimizing": {
+    "1-找出重复出现的失败": "1-find-a-repeated-failure",
+    "2-在本地复现": "2-reproduce-it-locally",
+    "3-改动正确的层": "3-change-the-right-layer",
+    "4-验证改动": "4-verify-the-change"
+  },
+  "/docs/openui-lang/actions": {
+    "单个动作无需包装": "one-action-needs-no-wrapper",
+    "顺序执行多个动作": "several-actions-in-order",
+    "内置动作": "built-in-actions",
+    "自定义动作": "custom-actions",
+    "在应用中处理动作": "handling-actions-in-your-app",
+    "完整示例": "complete-example",
+    "何时使用": "when-to-use-it",
+    "toassistant-的上下文": "context-for-toassistant",
+    "定义动作": "define-an-action",
+    "字段": "fields",
+    "在程序中使用": "using-it-in-a-program",
+    "事件对象": "the-event",
+    "组件中的动作-prop": "action-props-in-your-components",
+    "只接受部分动作的槽位": "slots-that-take-only-some-actions",
+    "renderer-上的-onaction": "onaction-on-the-renderer",
+    "agentinterface-上的-onaction": "onaction-on-agentinterface",
+    "渲染器支持": "renderer-support"
+  },
+  "/docs/openui-lang/architecture": {
+    "当下的问题": "the-problem-today",
+    "openui-如何改变这一点": "how-openui-changes-this",
+    "这能带来什么": "what-this-enables",
+    "迭代与打磨": "iterate-and-refine",
+    "接入工具": "connecting-tools",
+    "一个具体例子": "a-concrete-example",
+    "生成": "generate",
+    "执行": "execute",
+    "1-定义工具": "1-define-your-tools",
+    "2-生成提示词并调用-llm": "2-generate-the-prompt-and-call-the-llm",
+    "3-渲染响应": "3-render-the-response",
+    "llm-生成的内容": "what-the-llm-generates",
+    "运行时发生了什么": "what-happens-at-runtime"
+  },
+  "/docs/openui-lang/benchmarks": {
+    "对比格式": "formats-compared",
+    "token-用量结果": "token-count-results",
+    "预估延迟": "estimated-latency",
+    "测试方法": "methodology",
+    "复现基准测试": "reproducing-the-benchmark",
+    "相同输出不同表示": "same-output-different-representations",
+    "为什么-json-render-比预期更重": "why-is-json-render-heavier-than-expected"
+  },
+  "/docs/openui-lang/comparison": {
+    "生成式-ui-框架": "generative-ui-frameworks",
+    "功能对比": "feature-comparison",
+    "如何选择框架": "choosing-a-framework"
+  },
+  "/docs/openui-lang/defining-components": {
+    "核心-api": "core-api",
+    "definecomponent-的必填字段": "required-fields-in-definecomponent",
+    "用-ref-实现嵌套": "nesting-pattern-with-ref",
+    "用-zunion-组合多种子组件类型": "union-multiple-component-types-pattern",
+    "动作-prop": "action-props",
+    "为可复用的辅助-schema-命名": "naming-reusable-helper-schemas",
+    "函数与动作": "functions-and-actions",
+    "root-字段": "the-root-field",
+    "schema-元数据说明": "notes-on-schema-metadata",
+    "在提示词输出中为组件分组": "grouping-components-in-prompt-output",
+    "扩展组件库": "extending-a-library",
+    "llm-生成最佳实践": "best-practices-for-llm-generation",
+    "为什么要分组": "why-group-components",
+    "添加分组说明": "adding-group-notes",
+    "提示词选项": "prompt-options",
+    "保持-schema-扁平": "keep-schemas-flat",
+    "有意识地排列-zod-键的顺序": "order-zod-keys-deliberately",
+    "使用有描述力的组件名": "use-descriptive-component-names",
+    "控制组件库规模": "limit-library-size",
+    "用-ref-组合而不是深度嵌套": "use-ref-for-composition-not-deep-nesting",
+    "在-promptoptions-中提供示例": "provide-examples-in-promptoptions",
+    "用带-notes-的-componentgroups": "use-componentgroups-with-notes"
+  },
+  "/docs/openui-lang/developer-tools": {
+    "安装": "installation"
+  },
+  "/docs/openui-lang/evolution-guide": {
+    "这一转变": "the-shift",
+    "从聊天响应到独立应用": "from-chat-response-to-standalone-app",
+    "v05-新增了什么": "what-v05-adds",
+    "保持不变的部分": "what-stayed-the-same",
+    "v01静态-ui-生成": "v01-static-ui-generation",
+    "v05带实时数据的交互应用": "v05-interactive-app-with-live-data",
+    "响应式状态": "reactive-state",
+    "数据获取": "data-fetching",
+    "内置函数": "built-in-functions",
+    "动作组合": "action-composition",
+    "响应式组件-propbinding": "reactive-component-props-binding",
+    "增量编辑": "incremental-editing"
+  },
+  "/docs/openui-lang/functions": {
+    "调用函数": "calling-a-function",
+    "内置函数": "built-in-functions",
+    "自定义函数": "custom-functions",
+    "在应用中使用函数": "using-functions-in-your-app",
+    "完整示例": "complete-example",
+    "何时使用": "when-to-use-it",
+    "非法参数": "invalid-arguments",
+    "未知函数": "unknown-functions",
+    "聚合": "aggregation",
+    "过滤与排序": "filtering--sorting",
+    "数学运算": "math",
+    "使用-each-迭代": "iteration-with-each",
+    "动作不是函数": "actions-are-not-functions",
+    "内置函数签名": "built-in-signatures",
+    "定义函数": "define-a-function",
+    "字段": "fields",
+    "fn-接收什么": "what-fn-receives"
+  },
+  "/docs/openui-lang/incremental-editing": {
+    "工作原理": "how-it-works",
+    "合并规则": "merge-rules",
+    "为什么使用": "why-use-it",
+    "启用编辑模式": "enabling-edit-mode",
+    "完整示例": "complete-example",
+    "何时使用": "when-to-use-it"
+  },
+  "/docs/openui-lang": {
+    "架构一览": "architecture-at-a-glance",
+    "你能构建什么": "what-can-you-build",
+    "为什么需要一门新语言": "why-a-new-language"
+  },
+  "/docs/openui-lang/interactivity": {
+    "动作": "actions",
+    "响应式状态variables": "reactive-state-variables",
+    "表单状态": "form-state",
+    "校验": "validation",
+    "内置动作类型": "built-in-action-types",
+    "内联模式": "inline-mode",
+    "在组件中使用-triggeraction": "using-triggeraction-in-components",
+    "持久化": "persistence",
+    "字段-hook": "field-hooks"
+  },
+  "/docs/openui-lang/message-protocol": {
+    "写入消息": "write-a-message",
+    "读取消息": "read-a-message",
+    "再次展示已存储的消息": "show-a-stored-message-again",
+    "把历史发送给模型": "send-history-to-the-model",
+    "完整示例": "complete-example",
+    "何时使用": "when-to-use-it",
+    "格式": "format",
+    "流式传输期间": "while-streaming",
+    "react-ui-聊天格式": "the-react-ui-chat-format"
+  },
+  "/docs/openui-lang/overview": {
+    "核心循环": "the-core-loop",
+    "示例": "example"
+  },
+  "/docs/openui-lang/patterns": {
+    "可搜索可排序的表格": "searchable-sortable-table",
+    "带编辑弹窗的-crud": "crud-with-edit-modal",
+    "带-kpi-卡片的仪表盘": "dashboard-with-kpi-cards",
+    "自动刷新监控": "auto-refresh-monitoring",
+    "跨标签页共享筛选器": "shared-filter-across-tabs"
+  },
+  "/docs/openui-lang/queries-mutations": {
+    "用-query-读取数据": "reading-data-with-query",
+    "使用-query-结果": "using-query-results",
+    "用-mutation-写入数据": "writing-data-with-mutation",
+    "工具如何接入运行时": "how-tools-connect-to-the-runtime",
+    "完整示例": "complete-example",
+    "何时使用": "when-to-use-it",
+    "响应式查询": "reactive-queries",
+    "自动刷新": "auto-refresh",
+    "错误处理": "error-handling"
+  },
+  "/docs/openui-lang/quickstart": {
+    "1-创建应用": "1-create-the-app",
+    "2-替换起步提示词": "2-replace-the-starter-prompts",
+    "3-添加食材储藏工具": "3-add-a-pantry-tool",
+    "4-添加菜谱组件": "4-add-a-recipe-component",
+    "5-试一试": "5-try-it",
+    "下一步": "next-steps"
+  },
+  "/docs/openui-lang/reactive-state": {
+    "声明变量": "declaring-a-variable",
+    "绑定到输入框": "binding-to-inputs",
+    "在表达式中使用变量": "using-variables-in-expressions",
+    "通过按钮改变状态": "changing-state-from-buttons",
+    "重置为默认值": "resetting-to-defaults",
+    "条件渲染": "conditional-rendering",
+    "响应式机制的工作原理": "how-reactivity-works",
+    "完整示例": "complete-example",
+    "你的组件需要做什么": "what-your-component-must-do",
+    "何时使用": "when-to-use-it"
+  },
+  "/docs/openui-lang/reliability": {
+    "提升可靠性": "improving-reliability",
+    "度量可靠性": "measure-reliability",
+    "生产环境可靠性": "production-reliability",
+    "开发阶段": "during-development",
+    "生产环境中": "in-production",
+    "自动修复-api": "autofix-api",
+    "集成选项": "integrations-options"
+  },
+  "/docs/openui-lang/renderer": {
+    "基本用法": "basic-usage",
+    "接入工具": "connecting-tools",
+    "错误处理": "error-handling",
+    "流式行为": "streaming-behavior",
+    "动作": "actions",
+    "供组件作者使用的-hook": "hooks-for-component-authors",
+    "嵌套-children-的示例": "example-with-nested-children"
+  },
+  "/docs/openui-lang/syntax": {
+    "支持的表达式类型": "supported-expression-types",
+    "规则": "rules",
+    "默认库常用签名": "common-default-library-signatures"
+  },
+  "/docs/openui-lang/system-prompts": {
+    "提示词在哪里生成": "where-the-prompt-is-built",
+    "1-cli适合大多数场景": "1-cli-recommended-for-most-setups",
+    "2-generatesystemprompt推荐的后端集成方式": "2-generatesystemprompt-recommended-backend-integration",
+    "生成的内容": "what-gets-generated",
+    "后端使用示例": "backend-usage-example",
+    "gateway-与自动修复": "gateway-and-autofix",
+    "libraryprompt前端简写": "libraryprompt-frontend-shorthand"
+  },
+  "/docs/openui-lang/telemetry": {
+    "为什么要收集遥测": "why-is-telemetry-collected",
+    "收集哪些内容": "what-is-being-collected",
+    "敏感数据呢": "what-about-sensitive-data",
+    "如何退出安装遥测": "how-do-i-opt-out-of-installation-telemetry",
+    "如何启用运行时遥测": "how-do-i-opt-in-to-runtime-telemetry",
+    "安装期间": "during-installation",
+    "运行时": "at-runtime"
+  },
+  "/docs/openui-lang/troubleshooting": {
+    "组件库定义问题": "library-definition-issues",
+    "llm-输出问题": "llm-output-issues",
+    "渲染器问题": "renderer-issues",
+    "为什么会报-component-was-defined-with-a-zod-3-schema": "why-do-i-get-component-was-defined-with-a-zod-3-schema",
+    "为什么-prop-在生成的提示词里显示为-any": "why-does-a-prop-show-up-as-any-in-the-generated-prompt",
+    "为什么多余的参数被丢弃了": "why-are-extra-arguments-being-dropped",
+    "为什么某个组件没有出现": "why-is-a-component-not-appearing",
+    "可以内联嵌套-children-吗还是必须用引用": "can-i-nest-children-inline-or-do-i-need-references",
+    "为什么-countarr-不起作用": "why-doesnt-countarr-work",
+    "为什么什么都不渲染": "why-does-nothing-render",
+    "query-或-mutation-被内联使用": "query-or-mutation-used-inline",
+    "如何调试错误": "how-do-i-debug-errors",
+    "onparseresult-与-onerror-的区别": "onparseresult-vs-onerror",
+    "为什么-props-出现在错误的位置": "why-are-props-appearing-in-the-wrong-position",
+    "为什么-ui-的部分内容缺失": "why-are-parts-of-the-ui-missing",
+    "为什么-query-没有获取到数据": "why-isnt-my-query-fetching-data"
+  },
+  "/docs/openui-lang/whats-new": {
+    "自定义函数": "custom-functions",
+    "自定义动作": "custom-actions",
+    "单个动作无需包装器": "one-action-needs-no-wrapper",
+    "toassistant-的上下文": "context-for-toassistant",
+    "动作-prop": "action-props",
+    "入口规则": "entry-rule",
+    "消息格式": "message-format",
+    "vuesvelte-与-angular": "vue-svelte-and-angular"
+  },
+  "/docs/agent/core-concepts/artifacts": {
+    "工件出现在哪里": "where-an-artifact-shows-up",
+    "静态与实时": "static-vs-live",
+    "自定义工件": "custom-artifacts"
+  },
+  "/docs/agent/core-concepts/conversations": {
+    "存储了什么": "what-gets-stored",
+    "访问会话": "accessing-conversations"
+  },
+  "/docs/agent/core-concepts/generative-ui": {
+    "交互性": "interactivity"
+  },
+  "/docs/agent/customize/message-rendering": {
+    "组件接收到什么": "what-a-component-receives",
+    "自定义-assistantmessage": "a-custom-assistantmessage",
+    "自定义工具时间线": "a-custom-tool-timeline",
+    "优先级": "precedence"
+  },
+  "/docs/agent/customize/sidebar": {
+    "在线程列表上方添加导航项": "add-nav-items-above-the-thread-list",
+    "将导航项连接到页面": "wire-items-to-pages",
+    "完全替换侧边栏": "replace-the-whole-sidebar"
+  },
+  "/docs/agent/customize/welcome-and-starters": {
+    "会话起步建议": "conversation-starters",
+    "welcome-slot": "the-welcome-slot",
+    "完全替换": "replace-it-entirely"
+  },
+  "/docs/agent/getting-started/introduction": {
+    "何时使用-agent-interface": "when-to-use-agent-interface",
+    "集成边界": "the-integration-boundary"
+  },
+  "/docs/agent/getting-started/quickstart": {
+    "1-创建应用": "1-create-the-application",
+    "2-运行": "2-run",
+    "3-分享预览": "3-share-a-preview",
+    "延伸阅读": "what-to-read-next"
+  },
+  "/docs/agent/guides/custom-artifacts": {
+    "1-生成工件": "1-produce-the-artifact",
+    "2-编写渲染器": "2-write-the-renderer",
+    "3-注册它": "3-register-it"
+  },
+  "/docs/agent/guides/open-ended-html": {
+    "工作原理": "how-it-works",
+    "教会模型": "teach-the-model",
+    "上生产环境之前": "before-production"
+  },
+  "/docs/agent/reference/adapters-and-formats": {
+    "导入来源": "import-sources",
+    "两条通道": "the-two-channels",
+    "流式适配器": "stream-adapters",
+    "消息格式": "message-formats",
+    "相关内容": "related",
+    "端点约定": "endpoint-contract",
+    "消息格式的应用时机": "message-format-application",
+    "错误行为": "error-behavior",
+    "选择指南": "selection-guide",
+    "ag-ui-事件词汇表": "ag-ui-event-vocabulary"
+  },
+  "/docs/agent/reference/agentinterface-props": {
+    "一览": "at-a-glance",
+    "适配器": "adapters",
+    "渲染": "rendering",
+    "主题": "theme",
+    "品牌": "branding",
+    "起步建议": "starters",
+    "路由": "routing",
+    "滚动": "scrolling",
+    "相关参考": "related-references"
+  },
+  "/docs/agent/reference/components": {
+    "基础组件与静态成员": "primitives--statics",
+    "另请参阅": "see-also"
+  },
+  "/docs/agent/reference/define-artifact-renderer": {
+    "配置类型": "config-type",
+    "注册表行为": "registry-behavior",
+    "完整示例": "full-example",
+    "另请参阅": "see-also",
+    "两条调用路径": "two-invocation-paths",
+    "返回值": "return-value",
+    "在运行时查找渲染器": "looking-renderers-up-at-runtime",
+    "进阶原始注册表": "advanced-the-raw-registry"
+  },
+  "/docs/agent/reference/hooks": {
+    "导航": "navigation",
+    "工件存储与注册表": "artifact-storage--registry",
+    "线程与消息": "threads--messages",
+    "详细视图": "detailed-views",
+    "各-hook-的可调用位置": "where-each-hook-can-be-called"
+  },
+  "/docs/agent/reference/self-hosting": {
+    "1-连接你的-llm": "1-connect-your-llm",
+    "2-流式你的路由必须流式": "2-stream--your-route-must-stream",
+    "3-持久化会话": "3-persist-conversations",
+    "4-存储工件": "4-store-artifacts",
+    "5-框架无关纯-web-requestresponse": "5-framework-agnostic-plain-web-requestresponse",
+    "你现在拥有什么": "what-you-have-now",
+    "选择-streamadapter-与-messageformat": "choosing-streamadapter-and-messageformat",
+    "配方openai": "recipe-openai",
+    "配方anthropic转换为-ag-ui": "recipe-anthropic-translate-to-ag-ui",
+    "遵守中止信号": "honor-the-abort-signal",
+    "改用自定义-chatstorage": "custom-chatstorage-instead"
+  },
+  "/docs/build-agents/frameworks/langgraph": {
+    "架构": "architecture",
+    "添加智能体转换器": "add-the-agent-transformer",
+    "添加代理路由": "add-the-proxy-route",
+    "连接前端": "connect-the-frontend",
+    "项目结构": "project-layout",
+    "运行示例": "run-the-example",
+    "部署到-langgraph-platform": "deploy-to-langgraph-platform",
+    "使用其他聊天界面": "use-a-different-chat-ui"
+  },
+  "/docs/build-agents/frameworks/pi": {
+    "连接方式": "how-it-connects",
+    "连接前端": "connecting-the-frontend",
+    "桥接路由": "the-bridge-route",
+    "思考状态": "thinking-states",
+    "选择工作目录": "choosing-the-workspace",
+    "安全": "security",
+    "认证": "authentication",
+    "项目结构": "project-layout",
+    "运行示例": "run-the-example",
+    "使用其他聊天界面": "use-a-different-chat-ui"
+  },
+  "/docs/build-agents/frameworks/vercel-ai-sdk": {
+    "连接方式": "how-it-connects",
+    "后端": "backend",
+    "项目结构": "project-layout",
+    "运行示例": "run-the-example",
+    "使用其他聊天界面": "use-a-different-chat-ui"
+  },
+  "/docs/build-agents/frameworks/vercel-eve": {
+    "连接方式": "how-it-connects",
+    "接入-openui": "connecting-openui",
+    "教-eve-使用-openui-lang": "teaching-eve-openui-lang",
+    "会话桥接": "the-session-bridge",
+    "工具调用与流式-ui": "tool-calls-and-streamed-ui",
+    "会话线程持久化": "thread-persistence",
+    "认证与安全": "authentication-and-security",
+    "项目结构": "project-layout",
+    "运行示例": "run-the-example",
+    "使用其他聊天界面": "use-a-different-chat-ui"
+  },
+  "/docs/gateway/api/chat-completions": {
+    "配置客户端": "configure-the-client",
+    "生成-openui-lang": "generate-openui-lang",
+    "纯文本请求": "plain-text-requests",
+    "流式输出到智能体界面": "stream-to-an-agent-ui",
+    "函数工具": "function-tools"
+  },
+  "/docs/gateway/api/conversations": {
+    "创建并使用会话": "create-and-use-a-conversation",
+    "读取会话条目": "read-conversation-items",
+    "端点一览": "endpoint-summary",
+    "从你的服务端设置所有者": "owners-from-your-server"
+  },
+  "/docs/gateway/api/image-search": {
+    "发起请求": "make-a-request",
+    "请求参数": "request",
+    "读取结果": "read-the-result",
+    "作为函数工具使用": "use-as-a-function-tool",
+    "数据": "data",
+    "定价": "pricing",
+    "错误": "errors"
+  },
+  "/docs/gateway/api/web-search": {
+    "发起请求": "make-a-request",
+    "请求参数": "request",
+    "读取结果": "read-the-result",
+    "作为函数工具使用": "use-as-a-function-tool",
+    "数据": "data",
+    "定价": "pricing",
+    "错误": "errors"
+  },
+  "/docs/openui-lang/specification": {
+    "语法概览": "syntax-overview",
+    "核心规则": "core-rules",
+    "入口语句": "entry-statement",
+    "函数调用": "function-calls",
+    "动作表达式": "action-expressions",
+    "存储消息": "stored-messages",
+    "错误码": "error-codes",
+    "提示词功能开关": "prompt-feature-flags",
+    "流式传输": "streaming",
+    "内置动作": "built-in-actions",
+    "非法动作": "invalid-actions",
+    "受限动作槽位": "restricted-action-slots"
+  },
+  "/docs/openui-lang/specification/v0.1": {
+    "语法概览": "syntax-overview",
+    "核心规则": "core-rules",
+    "表达式与类型": "expressions--types",
+    "组件解析": "component-resolution",
+    "映射逻辑": "the-mapping-logic",
+    "可选参数": "optional-arguments",
+    "流式传输与提升": "streaming--hoisting",
+    "工作原理": "how-it-works",
+    "完整语法示例": "complete-syntax-example",
+    "对组件设计的关键影响": "critical-implications-for-component-design"
+  },
+  "/docs/openui-lang/specification/v0.5": {
+    "语法概览": "syntax-overview",
+    "表达式与类型": "expressions--types",
+    "核心规则": "core-rules",
+    "响应式状态variables": "reactive-state-variables",
+    "内置函数": "built-in-functions",
+    "query-与-mutation": "query-and-mutation",
+    "组件解析": "component-resolution",
+    "提示词功能开关": "prompt-feature-flags",
+    "流式传输与提升": "streaming--hoisting",
+    "运算符": "operators",
+    "成员访问与数组提取": "member-access-and-array-pluck",
+    "数据类内置函数": "data-builtins",
+    "迭代": "iteration",
+    "动作步骤action-内": "action-steps-inside-action",
+    "query读取数据": "query-read-data",
+    "mutation写入数据": "mutation-write-data",
+    "动作组合": "action-composition"
+  },
+  "/docs/gateway/api/responses": {
+    "配置客户端": "configure-the-client",
+    "发起请求": "make-a-request",
+    "会话历史": "conversation-history",
+    "工具": "tools"
+  },
+  "/docs/openui-lang/examples/design-systems/shadcn": {
+    "自带组件库": "bringing-your-own-component-library",
+    "架构": "architecture",
+    "项目结构": "project-layout",
+    "运行示例": "run-the-example"
+  },
+  "/docs/openui-lang/examples/miscellaneous/react-email": {
+    "用-openui-lang-构建邮件组件库": "building-an-email-library-with-openui-lang",
+    "架构": "architecture",
+    "项目结构": "project-layout",
+    "运行示例": "run-the-example"
+  },
+  "/blog/beyond-the-chatbar": {
+    "但这其实不是设计潮流": "but-this-isnt-really-a-design-trend",
+    "聊天是一种妥协": "chat-is-a-compromise",
+    "智能体界面的演进": "evolution-of-the-agentic-interface",
+    "但它仍有一个问题": "but-it-still-has-a-problem",
+    "要走到那一步需要什么": "what-it-takes-to-get-there",
+    "第一阶段文本": "stage-1-text",
+    "第二阶段内联生成式-ui": "stage-2-inline-generative-ui",
+    "第三阶段聊天作为构建器": "stage-3-chat-as-a-builder",
+    "第四阶段嵌入式智能体-sdk": "stage-4-embedded-agentic-sdk"
+  },
+  "/blog/build-ai-dashboards-into-your-app": {
+    "ai-仪表盘建立在声明式程序之上而非生成的代码": "ai-dashboards-rest-on-a-declarative-program-not-generated-code",
+    "模型有时会写出一个跑不起来的仪表盘": "a-model-will-sometimes-write-a-dashboard-that-doesnt-work",
+    "能跑起来的仪表盘也可能展示错误的数字": "a-dashboard-that-works-can-still-show-the-wrong-numbers",
+    "人们从来不会只建一次仪表盘": "people-never-build-a-dashboard-just-once",
+    "分享让每个仪表盘都成为一道安全边界": "sharing-turns-every-dashboard-into-a-security-boundary",
+    "在你的应用里每个-token-都计入你的账单": "in-your-app-every-token-is-on-your-bill",
+    "把它构建进你的应用": "building-this-into-your-app",
+    "数据泄露": "data-leaks",
+    "代码执行": "code-execution",
+    "访问控制": "access-control"
+  },
+  "/blog/generative-ui-benchmark": {
+    "测试方法": "methodology",
+    "结果": "results",
+    "token": "tokens",
+    "成本": "cost",
+    "在生产环境运行生成式-ui-的经验": "lessons-from-running-generative-ui-in-production",
+    "openui-在多数模型上领先": "openui-leads-on-most-models",
+    "屏幕越大越难": "screens-get-harder-as-they-grow",
+    "失败时用户看到什么": "when-it-fails-what-does-the-user-see"
+  },
+  "/blog/how-chatgpt-intelligent-ui-works": {
+    "什么是-intelligent-ui": "what-is-intelligent-ui",
+    "组成部分": "building-blocks",
+    "推理格式": "inference-format",
+    "服务端编译": "server-side-compilation",
+    "客户端运行时": "client-runtime",
+    "渲染": "rendering",
+    "设计系统与组件目录": "design-system-and-catalog",
+    "流式传输": "streaming",
+    "数据": "data",
+    "动作actions": "actions",
+    "appblock-逃生舱": "appblock-escape-hatch",
+    "markdown-回退": "markdown-fallback",
+    "尚存的不完善之处": "rough-edges",
+    "研究方法": "methodology",
+    "编译写到一半的响应": "compiling-a-half-written-response",
+    "三类更新": "three-kinds-of-update",
+    "在客户端": "on-the-client",
+    "服务端定义的组件": "server-defined-components",
+    "绑定工具结果": "binding-tool-results",
+    "延续会话": "continuing-the-conversation"
+  },
+  "/blog/how-claude-dashboards-work": {
+    "什么是-claude-仪表盘": "what-are-claude-dashboards",
+    "仪表盘必须解决的问题": "the-problem-a-dashboard-has-to-solve",
+    "核心概念": "concepts",
+    "组装起来构建时与运行时": "putting-it-together-build-time-and-run-time",
+    "安全性": "security",
+    "结语claude-仪表盘与-openui": "parting-thoughts-claude-dashboards-and-openui",
+    "研究方法": "methodology",
+    "存储文档": "stored-documents",
+    "数据集": "datasets",
+    "页面": "the-page",
+    "dash-运行时": "the-dash-runtime",
+    "参数params": "params",
+    "查看器": "the-viewer",
+    "校验循环": "the-verification-loop",
+    "sources-面板": "the-sources-panel",
+    "构建时claude-撰写文档": "build-time-claude-writes-the-documents",
+    "运行时查看器为每位读者运行文档": "run-time-the-viewer-runs-them-for-each-reader",
+    "沙箱隔离": "sandboxing",
+    "凭据处理": "credential-handling",
+    "访问控制": "access-control",
+    "权限边界": "permission-boundary",
+    "安全面更小": "security-is-smaller"
+  },
+  "/blog/intelligent-ui-needs-a-new-html": {
+    "每家-ai-实验室都在发明自己的推理语言": "every-ai-lab-is-inventing-its-own-inference-language",
+    "它们全都走向同一种架构": "all-of-them-arrive-at-the-same-architecture",
+    "这部电影我们看过": "weve-seen-this-movie-before",
+    "为什么不直接用-html": "why-not-just-html",
+    "碎片化未来的代价": "the-cost-of-a-fragmented-future",
+    "属于智能体时代的-html": "an-html-for-the-agentic-era",
+    "结语": "parting-thoughts",
+    "供应商中立": "vendor-neutrality",
+    "面向开发者的共享语法": "a-shared-grammar-for-developers"
+  },
+  "/blog/mcp-apps-put-the-interface-at-the-wrong-level": {
+    "mcp-的力量在于组合": "mcps-power-is-in-composition",
+    "现在工具可以自带界面": "now-tools-can-bring-their-own-interfaces",
+    "但界面该归谁所有": "but-who-owns-the-ui",
+    "有些时候工具确实是正确的位置": "sometimes-the-tool-is-the-right-place",
+    "但多数时候并不是": "more-often-than-not-it-isnt",
+    "宿主不能直接生成吗": "cant-the-host-just-generate-this",
+    "我们构建了一个生成式-ui-mcp-来探索这一点": "we-built-a-generative-ui-mcp-to-explore-this",
+    "宿主才是天然的归宿": "the-host-is-the-natural-destination",
+    "我们看到的走向": "where-we-see-this-going"
+  },
+  "/blog/oui-1": {
+    "为什么我们做-oui-1": "why-we-built-oui-1",
+    "找到符合约束的模型": "finding-a-model-that-fit-the-constraints",
+    "差距成了我们的北极星": "the-gap-became-the-north-star",
+    "我们如何训练它": "how-we-trained-it",
+    "结果": "results",
+    "未来的方向": "directions-from-here",
+    "参考资料": "references",
+    "第一阶段监督微调": "phase-1-supervised-fine-tuning",
+    "第二阶段自蒸馏": "phase-2-self-distillation",
+    "第三阶段泛化到-27-个组件库": "phase-3-generalizing-across-27-component-libraries"
+  },
+  "/blog/rust-wasm-parser": {
+    "流水线": "the-pipeline",
+    "wasm-边界税": "the-wasm-boundary-tax",
+    "尝试的修复跳过-json-往返": "attempted-fix-skip-the-json-round-trip",
+    "真正的修复彻底消除边界": "the-real-fix-eliminate-the-boundary-entirely",
+    "算法层面的问题on-的流式解析": "the-algorithmic-problem-on-streaming",
+    "总结": "summary",
+    "wasm-真正适用的场景": "when-wasm-actually-helps",
+    "核心要点": "key-takeaways",
+    "基准测试json-字符串-vs-直接-jsvalue1000-次运行单位-µs": "benchmark-json-string-vs-direct-jsvalue-1000-runs-µs-per-call",
+    "基准测试方法单次解析": "benchmark-method-one-shot-parse",
+    "结果单次解析中位数-µs1000-次运行": "results-one-shot-parse-median-µs-1000-runs",
+    "修复方案语句级增量缓存": "the-fix-statement-level-incremental-caching",
+    "基准测试方法全流式总解析成本": "benchmark-method-full-stream-total-parse-cost",
+    "结果全流式总解析成本所有数据块的中位数-µs": "results-full-stream-total-parse-cost-median-µs-across-all-chunks",
+    "为什么两个-ts-数字看起来不一样": "why-the-two-ts-numbers-look-different"
+  },
+  "/blog/state-of-generative-ui-report": {
+    "传输层ag-ui-vs-mcp-apps": "transport-ag-ui-vs-mcp-apps",
+    "生成方式静态-vs-声明式-vs-开放式": "generation-static-vs-declarative-vs-open-ended",
+    "token-效率基准格式选择就是延迟与成本选择": "token-efficiency-benchmarks-format-choice-is-a-latency-and-cost-choice",
+    "如何选择生成式-ui-技术栈": "how-to-choose-a-generative-ui-stack",
+    "参考资料": "references",
+    "ag-ui把智能体-ui-流式送进你自己的前端": "ag-ui-streaming-agent-ui-into-your-own-frontend",
+    "mcp-apps在-chatgptclaude-等宿主内渲染-ui": "mcp-apps-rendering-ui-inside-chatgpt-claude-and-other-hosts",
+    "ag-ui-vs-mcp-apps-是一个伪选择": "ag-ui-vs-mcp-apps-is-a-false-choice",
+    "静态生成智能体选择预构建的组件": "static-generation-the-agent-selects-pre-built-components",
+    "声明式生成智能体用你的目录组装规范": "declarative-generation-the-agent-composes-a-spec-from-your-catalog",
+    "开放式生成模型直接写原始-html": "open-ended-generation-the-model-writes-raw-html",
+    "组合使用在声明式目录里放一个开放式组件": "combining-styles-an-open-ended-component-inside-a-declarative-catalog"
+  },
+  "/blog/stop-making-ai-write-json": {
+    "我们从-json-起步当然会这样": "we-started-with-json-because-of-course-we-did",
+    "用-json-做交互很快就变得丑陋": "the-json-approach-to-interactivity-it-gets-ugly-fast",
+    "如果-llm-直接写代码呢": "what-if-the-llm-just-wrote-code-instead",
+    "增量编辑就是重新赋值": "incremental-editing-is-just-reassignment",
+    "错误变得有用而不只是更少": "errors-got-useful-not-just-fewer",
+    "token-节省是收据不是理由": "token-savings-are-the-receipt-not-the-reason",
+    "那就直接用-javascript": "so-just-use-javascript",
+    "完整对比同一个-todo-应用两种格式": "the-full-picture-one-todo-app-two-formats",
+    "两者之间的空间": "the-space-in-between",
+    "状态绑定": "state-binding",
+    "条件属性": "conditional-props",
+    "可见性条件": "visibility-conditions",
+    "动作处理器": "action-handlers",
+    "拉远看全貌": "zooming-out",
+    "数据变换与函数式组合": "data-transforms-and-functional-composition",
+    "查询与变更": "queries-and-mutations"
+  },
+  "/blog/the-llm-is-not-your-query-engine": {
+    "现状工具调用循环": "status-quo-the-tool-calling-loop",
+    "问题分析": "problem-analysis",
+    "生成式-ui-的替代方案让模型生成界面": "the-generative-ui-alternative-the-model-generates-the-interface",
+    "权衡对比": "trade-off-comparison",
+    "边界情况与局限": "edge-cases-and-limitations",
+    "总结": "summary",
+    "重新生成也被重构了": "regeneration-is-also-restructured",
+    "生成式-ui-可将-llm-token-用量降低约-94": "generative-ui-can-reduce-llm-token-usage-by-about-94"
+  }
+}

@@ -358,6 +358,16 @@
       "listFrom": {
         "sitemap": "https://www.opensre.com/docs/sitemap.xml"
       }
+    },
+    {
+      "id": "openui",
+      "dir": "openui-docs-cn",
+      "origin": "https://www.openui.com",
+      "mirror": "https://lif3ng-vibe.github.io/docs-cn/openui",
+      "useSourceFrontmatter": false,
+      "listFrom": {
+        "sitemap": "https://www.openui.com/sitemap.xml"
+      }
     }
   ]
 }
