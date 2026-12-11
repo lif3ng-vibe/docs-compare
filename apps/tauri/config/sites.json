@@ -267,5 +267,12 @@
     "origin": "https://openworker.com",
     "mirror": "https://lif3ng-vibe.github.io/docs-cn/openworker",
     "anchorMapUrl": "anchor-maps/openworker.json"
+  },
+  {
+    "id": "gpui",
+    "name": "GPUI 文档",
+    "origin": "https://gpui.rs",
+    "mirror": "https://lif3ng-vibe.github.io/docs-cn/gpui",
+    "anchorMapUrl": "anchor-maps/gpui.json"
   }
 ]

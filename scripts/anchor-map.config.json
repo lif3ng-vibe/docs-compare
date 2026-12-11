@@ -383,6 +383,27 @@
           { "githubDir": "openworker-docs-cn/marketing", "prefix": "/", "ext": ".html" }
         ]
       }
+    },
+    {
+      "id": "gpui",
+      "dir": "gpui-docs-cn",
+      "origin": "https://gpui.rs",
+      "mirror": "https://lif3ng-vibe.github.io/docs-cn/gpui",
+      "useSourceFrontmatter": false,
+      "listFrom": {
+        "ext": ".md",
+        "dirs": [
+          { "githubDir": "gpui-docs-cn/docs/src", "prefix": "/docs" }
+        ]
+      },
+      "manualOverrides": {
+        "/docs": { "引言": "introduction" },
+        "/community": { "社区": "community" },
+        "/examples/patterns": {
+          "gpui-的贡献者": "gpui-is-made-possible-by",
+          "参与-gpui-贡献": "contributing-to-gpui"
+        }
+      }
     }
   ]
 }

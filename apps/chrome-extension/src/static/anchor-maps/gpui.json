@@ -1,0 +1,54 @@
+{
+  "/docs/app/accessibility": {
+    "无障碍": "accessibility"
+  },
+  "/docs/concepts/actions": {
+    "动作与按键绑定": "actions-and-key-bindings"
+  },
+  "/docs/concepts/async": {
+    "异步与后台工作": "async-and-background-work"
+  },
+  "/docs/concepts/contexts": {
+    "上下文": "contexts"
+  },
+  "/docs/concepts/entities": {
+    "实体与数据流": "entities-and-data-flow"
+  },
+  "/docs/concepts/focus": {
+    "焦点": "focus"
+  },
+  "/docs/concepts/overview": {
+    "概览": "overview"
+  },
+  "/docs/concepts/testing": {
+    "测试": "testing"
+  },
+  "/docs/concepts/views-elements": {
+    "视图与元素": "views-and-elements"
+  },
+  "/docs/contributing": {
+    "为-gpui-做贡献": "contributing-to-gpui"
+  },
+  "/docs/examples": {
+    "示例画廊": "example-gallery"
+  },
+  "/docs/installation": {
+    "安装": "installation"
+  },
+  "/docs/reference/versioning": {
+    "版本管理与发布": "versioning-and-releases"
+  },
+  "/docs/troubleshooting": {
+    "故障排查": "troubleshooting"
+  },
+  "/docs": {
+    "引言": "introduction"
+  },
+  "/community": {
+    "社区": "community"
+  },
+  "/examples/patterns": {
+    "gpui-的贡献者": "gpui-is-made-possible-by",
+    "参与-gpui-贡献": "contributing-to-gpui"
+  }
+}
