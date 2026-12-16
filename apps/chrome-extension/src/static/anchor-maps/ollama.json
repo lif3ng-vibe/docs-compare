@@ -43,7 +43,7 @@
   "/api/errors": {
     "状态码": "status-codes",
     "错误消息": "error-messages",
-    "流式输出期间发生的错误": "errors-that-occur-while-streaming"
+    "流式输出期间发生的错误": "streaming-errors"
   },
   "/api/introduction": {
     "快速开始": "get-started",
@@ -84,6 +84,10 @@
   },
   "/api/usage": {
     "响应示例": "example-response"
+  },
+  "/capabilities/audio": {
+    "快速开始": "quick-start",
+    "通过-api-转录音频": "transcribe-audio-with-the-api"
   },
   "/capabilities/decision": {
     "准备工作": "setup",
@@ -174,12 +178,34 @@
     "多模态模型": "multimodal-models"
   },
   "/cloud": {
-    "api-密钥": "api-key",
-    "ollama-应用或-cli": "ollama-app-or-cli",
-    "模型": "models",
-    "用量": "usage",
+    "选择连接方式": "choose-how-to-connect",
+    "仅使用本地模型": "use-only-local-models",
     "模型退役": "retirements",
     "数据处理": "data-handling"
+  },
+  "/cloud/api": {
+    "创建密钥": "create-a-key",
+    "发送请求": "send-a-request"
+  },
+  "/cloud/faq": {
+    "ollama-会把我的提示词与回答传回-ollama-com-吗？": "does-ollama-send-my-prompts-and-answers-back-to-ollama-com",
+    "api-密钥与我的-ollama-公钥有什么区别？": "what-is-the-difference-between-an-api-key-and-my-ollama-public-key",
+    "在哪里可以找到我的-ollama-公钥？": "where-can-i-find-my-ollama-public-key",
+    "把密钥添加到你的账户": "add-the-key-to-your-account",
+    "在磁盘上找到密钥": "find-the-key-on-disk"
+  },
+  "/cloud/model-lifecycle": {
+    "即将退役": "upcoming-retirements",
+    "已退役": "past-retirements"
+  },
+  "/cloud/models": {
+    "登录": "sign-in",
+    "运行云端模型": "run-a-cloud-model",
+    "模型名称": "model-names"
+  },
+  "/cloud/usage": {
+    "用量-api": "usage-api",
+    "余额-api": "balance-api"
   },
   "/context-length": {
     "设置上下文长度": "setting-context-length",
@@ -198,6 +224,7 @@
   },
   "/faq": {
     "如何升级-ollama？": "how-can-i-upgrade-ollama",
+    "如何安装预发布版本？": "how-do-i-install-a-pre-release",
     "如何查看日志？": "how-can-i-view-the-logs",
     "我的-gpu-与-ollama-兼容吗？": "is-my-gpu-compatible-with-ollama",
     "如何指定上下文窗口大小？": "how-can-i-specify-the-context-window-size",
@@ -216,6 +243,7 @@
     "为什么-windows-10-上-wsl2-的网络很慢？": "why-is-networking-slow-in-wsl2-on-windows-10",
     "如何将模型预加载到-ollama-以获得更快的响应？": "how-can-i-preload-a-model-into-ollama-to-get-faster-response-times",
     "如何让模型常驻内存或立即卸载？": "how-do-i-keep-a-model-loaded-in-memory-or-make-it-unload-immediately",
+    "如何控制-mlx-会话缓存？": "how-do-i-control-the-mlx-conversation-cache",
     "如何管理-ollama-服务器可排队的最大请求数？": "how-do-i-manage-the-maximum-number-of-requests-the-ollama-server-can-queue",
     "ollama-如何处理并发请求？": "how-does-ollama-handle-concurrent-requests",
     "ollama-如何在多个-gpu-上加载模型？": "how-does-ollama-load-models-on-multiple-gpus",
@@ -482,6 +510,35 @@
     "下一步": "next-steps",
     "1-创建-api-密钥": "1-create-an-api-key",
     "2-发送请求": "2-send-a-request"
+  },
+  "/teams": {
+    "创建团队": "create-a-team",
+    "加入团队": "join-a-team",
+    "管理你的团队": "manage-your-team"
+  },
+  "/teams/api-keys": {
+    "选择密钥归属者": "choose-a-key-owner",
+    "创建密钥": "create-a-key",
+    "查看与吊销密钥": "review-and-revoke-keys",
+    "连接设备": "connect-a-device"
+  },
+  "/teams/members": {
+    "管理员与成员": "admins-and-members",
+    "通过电子邮件邀请": "invite-by-email",
+    "通过链接邀请": "invite-with-a-link",
+    "更改角色": "change-a-role",
+    "移除成员或退出团队": "remove-a-member-or-leave"
+  },
+  "/teams/settings": {
+    "更改团队名称": "change-the-team-name",
+    "更改团队头像": "change-the-team-profile-picture",
+    "找不到设置": "missing-settings"
+  },
+  "/teams/usage": {
+    "查看用量": "review-usage",
+    "共享额度": "shared-credits",
+    "管理账单": "manage-billing",
+    "用量与余额-api": "usage-and-balance-apis"
   },
   "/troubleshooting": {
     "llm-库": "llm-libraries",
