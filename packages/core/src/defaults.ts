@@ -285,6 +285,13 @@ const RAW = [
     mirror: 'https://lif3ng-vibe.github.io/docs-cn/gpui',
     anchorMapUrl: 'anchor-maps/gpui.json',
   },
+  {
+    id: 'claude-code-best-practice',
+    name: 'Claude Code 最佳实践',
+    origin: 'https://github.com/shanraisshan/claude-code-best-practice',
+    mirror: 'https://lif3ng-vibe.github.io/docs-cn/claude-code-best-practice',
+    anchorMapUrl: 'anchor-maps/claude-code-best-practice.json',
+  },
 ] as const;
 
 /** 解析一次并断言全绿:内置配置出错属构建期错误,不该静默兜底 */

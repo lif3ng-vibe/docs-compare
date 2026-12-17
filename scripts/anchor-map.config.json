@@ -385,6 +385,12 @@
       }
     },
     {
+      "id": "claude-code-best-practice",
+      "dir": "claude-code-best-practice-docs-cn",
+      "origin": "https://github.com/shanraisshan/claude-code-best-practice",
+      "mirror": "https://lif3ng-vibe.github.io/docs-cn/claude-code-best-practice"
+    },
+    {
       "id": "gpui",
       "dir": "gpui-docs-cn",
       "origin": "https://gpui.rs",
