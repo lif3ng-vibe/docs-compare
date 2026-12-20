@@ -410,6 +410,16 @@
           "参与-gpui-贡献": "contributing-to-gpui"
         }
       }
+    },
+    {
+      "id": "agentic-awesome-skills",
+      "dir": "agentic-awesome-skills-docs-cn",
+      "origin": "https://aaskills.tech",
+      "mirror": "https://lif3ng-vibe.github.io/docs-cn/agentic-awesome-skills",
+      "useSourceFrontmatter": false,
+      "listFrom": {
+        "sitemap": "https://aaskills.tech/sitemap.xml"
+      }
     }
   ]
 }

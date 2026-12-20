@@ -281,5 +281,12 @@
     "origin": "https://github.com/shanraisshan/claude-code-best-practice",
     "mirror": "https://lif3ng-vibe.github.io/docs-cn/claude-code-best-practice",
     "anchorMapUrl": "anchor-maps/claude-code-best-practice.json"
+  },
+  {
+    "id": "agentic-awesome-skills",
+    "name": "Agentic Awesome Skills",
+    "origin": "https://aaskills.tech",
+    "mirror": "https://lif3ng-vibe.github.io/docs-cn/agentic-awesome-skills",
+    "anchorMapUrl": "anchor-maps/agentic-awesome-skills.json"
   }
 ]

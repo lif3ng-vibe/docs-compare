@@ -292,6 +292,13 @@ const RAW = [
     mirror: 'https://lif3ng-vibe.github.io/docs-cn/claude-code-best-practice',
     anchorMapUrl: 'anchor-maps/claude-code-best-practice.json',
   },
+  {
+    id: 'agentic-awesome-skills',
+    name: 'Agentic Awesome Skills',
+    origin: 'https://aaskills.tech',
+    mirror: 'https://lif3ng-vibe.github.io/docs-cn/agentic-awesome-skills',
+    anchorMapUrl: 'anchor-maps/agentic-awesome-skills.json',
+  },
 ] as const;
 
 /** 解析一次并断言全绿:内置配置出错属构建期错误,不该静默兜底 */
