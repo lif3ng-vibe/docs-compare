@@ -299,6 +299,13 @@ const RAW = [
     mirror: 'https://lif3ng-vibe.github.io/docs-cn/agentic-awesome-skills',
     anchorMapUrl: 'anchor-maps/agentic-awesome-skills.json',
   },
+  {
+    id: 'n8n',
+    name: 'n8n 文档',
+    origin: 'https://docs.n8n.io',
+    mirror: 'https://lif3ng-vibe.github.io/docs-cn/n8n',
+    anchorMapUrl: 'anchor-maps/n8n.json',
+  },
 ] as const;
 
 /** 解析一次并断言全绿:内置配置出错属构建期错误,不该静默兜底 */

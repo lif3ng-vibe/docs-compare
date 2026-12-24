@@ -288,5 +288,12 @@
     "origin": "https://aaskills.tech",
     "mirror": "https://lif3ng-vibe.github.io/docs-cn/agentic-awesome-skills",
     "anchorMapUrl": "anchor-maps/agentic-awesome-skills.json"
+  },
+  {
+    "id": "n8n",
+    "name": "n8n 文档",
+    "origin": "https://docs.n8n.io",
+    "mirror": "https://lif3ng-vibe.github.io/docs-cn/n8n",
+    "anchorMapUrl": "anchor-maps/n8n.json"
   }
 ]

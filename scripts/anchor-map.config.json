@@ -420,6 +420,13 @@
       "listFrom": {
         "sitemap": "https://aaskills.tech/sitemap.xml"
       }
+    },
+    {
+      "id": "n8n",
+      "dir": "n8n-docs-cn",
+      "origin": "https://docs.n8n.io",
+      "mirror": "https://lif3ng-vibe.github.io/docs-cn/n8n",
+      "useSourceFrontmatter": false
     }
   ]
 }
